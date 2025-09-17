@@ -12,4 +12,7 @@ Sou uma desenvolvedora em aprendizado.
 - SQL
 - Banco de dados
 
-
+## 🛠️ Ferramentas
+- VS Code
+- Git & GitHub
+- MySQL
