@@ -1,16 +1,15 @@
-## Hi there 👋
+# 👋 Olá, me chamo Anna Reis
 
-<!--
-**annabreis6/annabreis6** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🙋‍♀️ Quem sou eu
+Sou uma desenvolvedora em aprendizado.
 
-Here are some ideas to get you started:
+## 📫 Contato
+- Email: anna_b_reis@estudante.sesisenai.org.br
+- GitHub: [Seu GitHub](https://github.com/annabreis6)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Tecnologias que conheço
+- HTML basico
+- SQL
+- Banco de dados
+
+
